@@ -1,0 +1,15 @@
+try:
+    num1, num2 = eval(input("Enter two numbers separated by a comma: "))
+    result = num1 / num2
+    print("Result is", result)
+except ZeroDivisionError:
+    print("Dividing by Zero is error!!!")
+    
+except SyntaxError:
+    print("Enter two numbers separated by a comma like this!: 1, 2")
+    
+except:
+    print("Wrong input!")
+    
+else:
+    print("No Exceptions!")
